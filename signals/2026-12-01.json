@@ -1,0 +1,33 @@
+{
+  "generated_at": "2026-12-01T10:07:51.712987+00:00",
+  "date": "2026-12-01",
+  "equity": 2000.0,
+  "candidates": [
+    {
+      "date": "2026-11-30",
+      "close": 25.56999969482422,
+      "trigger": 26.260000228881836,
+      "stop": 24.714734548417226,
+      "atr": 1.030177120309741,
+      "atr_pct": 0.04028850733691113,
+      "rsi2": 6.01578886264673,
+      "rsi14": 48.68777619638002,
+      "pullback_pct": 0.06950509021939646,
+      "pct_vs_sma50": 0.008813791904253583,
+      "pct_vs_sma200": 0.11632088291149287,
+      "dvol_musd": 176.99674212862016,
+      "stop_dist_pct": 0.0588448464202625,
+      "score": 68.7,
+      "s_trend": 61.0,
+      "s_depth": 99.0,
+      "s_oversold": 60.0,
+      "s_support": 85.0,
+      "s_vol": 39.0,
+      "ticker": "GME",
+      "sector": "consumer",
+      "earnings_in_days": 5,
+      "earnings_date": "2026-12-08",
+      "rejected": "reporta en 5 dias habiles"
+    }
+  ]
+}
