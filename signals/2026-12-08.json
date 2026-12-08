@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-08T07:15:03.062538+00:00",
+  "date": "2026-12-08",
+  "equity": 2000.0,
+  "candidates": [
+    {
+      "date": "2026-12-07",
+      "close": 136.00999450683594,
+      "trigger": 139.6199951171875,
+      "stop": 131.04040826139146,
+      "atr": 3.597931227222352,
+      "atr_pct": 0.026453432633890137,
+      "rsi2": 11.03633190621018,
+      "rsi14": 45.72144037675544,
+      "pullback_pct": 0.044068065267465296,
+      "pct_vs_sma50": -0.018040766664435284,
+      "pct_vs_sma200": 0.08389007029464175,
+      "dvol_musd": 918.5364454717254,
+      "stop_dist_pct": 0.06144955705373659,
+      "score": 58.5,
+      "s_trend": 55.0,
+      "s_depth": 63.0,
+      "s_oversold": 26.0,
+      "s_support": 70.0,
+      "s_vol": 94.0,
+      "ticker": "COP",
+      "sector": "energia",
+      "earnings_in_days": 42,
+      "earnings_date": "2027-02-04",
+      "rejected": null,
+      "plan": {
+        "entry": 139.6199951171875,
+        "stop": 131.04040826139146,
+        "target1": 152.48937540088156,
+        "stop_dist_pct": 0.06144955705373659,
+        "notional": 325.47020611573066,
+        "margin": 33.62735103057865,
+        "qty": 2.3311145788434757,
+        "leverage": 9.678734605641937,
+        "leverage_requested": 10.0,
+        "liq_price": 125.89265614791385,
+        "liq_dist_pct": 0.09831929128597844,
+        "risk_amount": 20.0,
+        "risk_pct_equity": 0.01,
+        "binding_constraint": "riesgo por operacion",
+        "gap_loss_20pct": 33.62735103057865,
+        "round_trip_cost_pct_margin": 2.7100456895797427,
+        "warnings": [
+          "Apalancamiento bajado de 10x a 9.7x: con un stop de 6.1% la liquidacion quedaria demasiado cerca."
+        ]
+      }
+    }
+  ]
+}
