@@ -1,6 +1,52 @@
 {
-  "generated_at": "2026-12-09T06:02:18.375554+00:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T09:54:46.031693+00:00",
+  "date": "2026-12-10",
   "equity": 2000.0,
-  "candidates": []
+  "candidates": [
+    {
+      "date": "2026-12-09",
+      "close": 266.5799865722656,
+      "trigger": 268.1000061035156,
+      "stop": 258.9476986074291,
+      "atr": 6.101538330724356,
+      "atr_pct": 0.022888208560511443,
+      "rsi2": 24.536114525844923,
+      "rsi14": 45.09125284063008,
+      "pullback_pct": 0.06708666116442476,
+      "pct_vs_sma50": -0.003543606330123706,
+      "pct_vs_sma200": 0.05607433515812951,
+      "dvol_musd": 2206.6813361906434,
+      "stop_dist_pct": 0.034137662393609665,
+      "score": 57.3,
+      "s_trend": 33.0,
+      "s_depth": 96.0,
+      "s_oversold": 0.0,
+      "s_support": 94.0,
+      "s_vol": 92.0,
+      "ticker": "JNJ",
+      "sector": "health",
+      "earnings_in_days": 33,
+      "earnings_date": "2027-01-26",
+      "rejected": null,
+      "plan": {
+        "entry": 268.1000061035156,
+        "stop": 258.9476986074291,
+        "target1": 281.8284673476454,
+        "stop_dist_pct": 0.034137662393609665,
+        "notional": 585.8631961790056,
+        "margin": 58.586319617900564,
+        "qty": 2.1852412638618106,
+        "leverage": 10.0,
+        "leverage_requested": 10.0,
+        "liq_price": 242.63050552368165,
+        "liq_dist_pct": 0.09499999999999997,
+        "risk_amount": 20.000000000000004,
+        "risk_pct_equity": 0.010000000000000002,
+        "binding_constraint": "riesgo por operacion",
+        "gap_loss_20pct": 58.586319617900564,
+        "round_trip_cost_pct_margin": 2.8000000000000003,
+        "warnings": []
+      }
+    }
+  ]
 }
