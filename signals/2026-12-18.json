@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-18T00:56:13.359735+00:00",
+  "date": "2026-12-18",
+  "equity": 2000.0,
+  "candidates": [
+    {
+      "date": "2026-12-17",
+      "close": 1325.0,
+      "trigger": 1331.469970703125,
+      "stop": 1278.9655452119014,
+      "atr": 35.002950327482445,
+      "atr_pct": 0.026417321001873544,
+      "rsi2": 1.8732017557004923,
+      "rsi14": 39.71725977826444,
+      "pullback_pct": 0.07247961991352349,
+      "pct_vs_sma50": -0.01697771784523281,
+      "pct_vs_sma200": 0.1523614977722806,
+      "dvol_musd": 4186.676618753052,
+      "stop_dist_pct": 0.039433428200785485,
+      "score": 87.3,
+      "s_trend": 84.0,
+      "s_depth": 96.0,
+      "s_oversold": 88.0,
+      "s_support": 72.0,
+      "s_vol": 94.0,
+      "ticker": "LLY",
+      "sector": "health",
+      "earnings_in_days": 33,
+      "earnings_date": "2027-02-03",
+      "rejected": null,
+      "plan": {
+        "entry": 1331.469970703125,
+        "stop": 1278.9655452119014,
+        "target1": 1410.2266089399604,
+        "stop_dist_pct": 0.039433428200785485,
+        "notional": 507.1839024029266,
+        "margin": 50.71839024029266,
+        "qty": 0.38092027125109856,
+        "leverage": 10.0,
+        "leverage_requested": 10.0,
+        "liq_price": 1204.9803234863282,
+        "liq_dist_pct": 0.09499999999999995,
+        "risk_amount": 20.0,
+        "risk_pct_equity": 0.01,
+        "binding_constraint": "riesgo por operacion",
+        "gap_loss_20pct": 50.71839024029266,
+        "round_trip_cost_pct_margin": 2.8000000000000003,
+        "warnings": []
+      }
+    }
+  ]
+}
